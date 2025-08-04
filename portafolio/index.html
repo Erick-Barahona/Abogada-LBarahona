@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <link rel="icon" href="img/icono.png" type="image/png" />
+  <title>Abogada Lesbia Barahona</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" integrity="sha512-CaBKq2kNzrV7IG0k9mh7yHYc9gKt3J8VPhZh6Yz4jmljqh0hn0Ct60hvAzSdzBW5V9Zy4Tqyo8eVKrHKvDmjGQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css" />
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a2e0b6a9c0.js" crossorigin="anonymous"></script>
+  <script src="https://cdn.emailjs.com/dist/email.min.js"></script>
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <header class="main-header split-header">
+    <div class="header-image">
+      <img src="img/perfil.png" alt="Foto de Lesbia Barahona" />
+    </div>
+    <div class="header-text">
+      <h1>Lesbia Barahona</h1>
+      <p>Abogada especializada en derecho civil y familiar</p>
+    </div>
+  </header>
+
+  <nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#sobre-mi">Sobre mí</a>
+    <a href="#servicios">Servicios</a>
+    <a href="#faq">FAQ</a>
+    <a href="#clientes">Clientes</a>
+    <a href="#blog">Blog</a>
+    <a href="#contacto">Contacto</a>
+  </nav>
+
+
+
+  <section id="inicio" class="hero">
+    <div class="hero-text animate-fade">
+      <h2>Comprometida con tu bienestar legal</h2>
+      <p>Asesoría y representación legal con ética y profesionalismo.</p>
+      <a href="#contacto" class="btn">Agenda una consulta</a>
+    </div>
+  </section>
+
+  <section id="sobre-mi" class="full-width light-bg">
+    <h2><i class="fa fa-gavel"></i> Sobre mí</h2>
+    <p>Soy Lesbia Barahona, abogada con más de 8 años de experiencia en derecho civil y familiar. Mi objetivo es
+      acompañarte con claridad, compromiso y honestidad en todo tu proceso legal.</p>
+  </section>
+
+  <section id="servicios" class="full-width very-light-bg">
+    <h2><i class="fa fa-balance-scale"></i> Servicios</h2>
+    <div class="service-list">
+      <div class="service-item">
+        <i class="fa fa-users"></i>
+        <h3>Derecho Familiar</h3>
+        <p>Divorcios, custodias, pensiones alimenticias.</p>
+      </div>
+      <div class="service-item">
+        <i class="fa fa-file"></i>
+        <h3>Derecho Civil</h3>
+        <p>Contratos, herencias, disputas civiles.</p>
+      </div>
+      <div class="service-item">
+        <i class="fa fa-comments"></i>
+        <h3>Asesoría Legal</h3>
+        <p>Consultas, redacción de documentos, representación.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="full-width faq-section">
+    <h2><i class="fa fa-question-circle"></i> Preguntas Frecuentes</h2>
+    <div class="faq-carousel">
+      <div class="faq-item">¿Cuánto cuesta una consulta inicial?</div>
+      <div class="faq-item">¿Qué necesito para iniciar un divorcio?</div>
+      <div class="faq-item">¿Puedo agendar citas virtuales?</div>
+      <div class="faq-item">¿Cuáles son los requisitos para una herencia?</div>
+      <div class="faq-item">¿Qué pasa si no me presentan en juicio?</div>
+      <div class="faq-item">¿Qué documentos necesito para una demanda?</div>
+    </div>
+  </section>
+
+  <section id="clientes" class="full-width testimonios-section">
+    <h2><i class="fa fa-users"></i> Clientes y Testimonios</h2>
+    <div class="testimonial animated-fade">
+      <p>"Gracias a Lesbia logré obtener la custodia de mis hijos. Muy profesional y humana."</p>
+      <strong>- Ana M.</strong>
+    </div>
+    <div class="testimonial animated-fade">
+      <p>"Nos ayudó con la legalización de una herencia familiar. Recomendadísima."</p>
+      <strong>- José R.</strong>
+    </div>
+  </section>
+
+  <section id="blog" class="full-width blog-section">
+    <h2><i class="fa fa-comments"></i> Blog Legal</h2>
+    <div class="blog-posts">
+      <div class="post scroll-reveal">
+        <h3>¿Qué es el divorcio por mutuo acuerdo?</h3>
+        <p>Descubre en qué consiste este tipo de divorcio, sus ventajas y cómo tramitarlo legalmente en Honduras.</p>
+        <a href="blog.html#divorcio" class="blog-btn">Leer más</a>
+      </div>
+      <div class="post scroll-reveal">
+        <h3>Custodia compartida: lo que debes saber</h3>
+        <p>¿Es mejor la custodia compartida o exclusiva? Conoce los criterios que toma en cuenta un juez.</p>
+        <a href="blog.html#custodia" class="blog-btn">Leer más</a>
+      </div>
+      <div class="post scroll-reveal">
+        <h3>Pensión alimenticia: derechos y deberes</h3>
+        <p>Todo padre o madre tiene la obligación legal de contribuir al bienestar de sus hijos.</p>
+        <a href="blog.html#pension" class="blog-btn">Leer más</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contacto" class="full-width contact-section">
+    <h2><i class="fa fa-envelope"></i> Contacto</h2>
+    <form id="contact-form">
+      <input type="text" name="from_name" placeholder="Tu nombre" required />
+      <input type="email" name="from_email" placeholder="Tu correo" required />
+      <textarea name="message" placeholder="Escribe tu mensaje..." required></textarea>
+      <button type="submit">Enviar mensaje</button>
+    </form>
+
+
+    <div id="success-message" class="hidden-message">
+      <p>✅ Tu mensaje fue enviado correctamente. Gracias por contactar.</p>
+    </div>
+
+  </section>
+  
+  <footer class="main-footer">
+    <div class="footer-content">
+      <div class="footer-left">
+        <p>&copy; 2025 Lesbia Barahona - Todos los derechos reservados</p>
+        <p>Tegucigalpa, Honduras</p>
+      </div>
+      <br>
+      <div class="footer-right">
+        <a href="https://wa.me/50492729517" target="_blank" title="WhatsApp"><i class="fa fa-whatsapp"></i></a>
+        <a href="mailto:chele4021@gmail.com" title="Correo"><i class="fa fa-envelope"></i></a>
+        <a href="https://facebook.com/lesbiabarahona" target="_blank" title="Facebook"><i class="fa fa-facebook"></i></a>
+        <a href="https://instagram.com/lesbiabarahona" target="_blank" title="Instagram"><i class="fa fa-instagram"></i></a>
+        <a href="https://linkedin.com/in/lesbiabarahona" target="_blank" title="LinkedIn"><i class="fa fa-linkedin"></i></a>
+      </div>
+    </div>
+  </footer>
+
+</body>
+
+</html>

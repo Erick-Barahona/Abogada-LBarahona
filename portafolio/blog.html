@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Blog Legal - Lesbia Barahona</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+    article {
+      scroll-margin-top: 100px;
+      margin-bottom: 3rem;
+    }
+    article:target {
+      outline: 3px solid #b03a2e;
+      outline-offset: 8px;
+      background-color: #fff8f0;
+      transition: background-color 0.6s ease, outline 0.6s ease;
+    }
+    .floating-top {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #2b2b4f;
+      color: white;
+      padding: 10px 14px;
+      border-radius: 50%;
+      font-size: 1.2rem;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+      z-index: 999;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+      display: none;
+    }
+    .floating-top.show {
+      display: block;
+    }
+  </style>
+</head>
+<body>
+
+  <header class="main-header">
+    <h1>Blog Legal</h1>
+    <p>Conoce tus derechos y obligaciones de manera clara y confiable</p>
+  </header>
+
+  <nav id="main-nav">
+    <a href="index.html#inicio">Inicio</a>
+    <a href="index.html#sobre-mi">Sobre mí</a>
+    <a href="index.html#servicios">Servicios</a>
+    <a href="index.html#faq">FAQ</a>
+    <a href="index.html#clientes">Clientes</a>
+    <a href="blog.html" class="active">Blog</a>
+    <a href="index.html#contacto">Contacto</a>
+  </nav>
+
+  <section id="blog" class="full-width blog-section">
+    <h2><i class="fas fa-blog"></i> Blog Legal</h2>
+
+    <article id="divorcio" class="post">
+      <h3>¿Qué es el divorcio por mutuo acuerdo?</h3>
+      <small>03/08/2025 - Derecho Familiar</small>
+      <p>El divorcio por mutuo acuerdo permite a ambas partes terminar su matrimonio sin juicio prolongado. Se tramita ante un juzgado con el acompañamiento de un abogado. Es ideal cuando hay consenso sobre hijos y bienes.</p>
+    </article>
+
+    <article id="custodia" class="post">
+      <h3>Custodia compartida: lo que debes saber</h3>
+      <small>27/07/2025 - Derecho de Familia</small>
+      <p>La custodia compartida es cuando ambos padres participan activamente en la crianza del menor. Requiere cooperación, estabilidad emocional y un ambiente sano. No siempre es la opción elegida por el juez.</p>
+    </article>
+
+    <article id="pension" class="post">
+      <h3>Pensión alimenticia: derechos y deberes</h3>
+      <small>20/07/2025 - Obligaciones Legales</small>
+      <p>La pensión alimenticia incluye alimentación, educación, salud y vestimenta. Se calcula según ingresos y necesidades del menor. Puede ser acordada o impuesta por juez si hay conflicto.</p>
+    </article>
+  </section>
+
+  <a href="#blog" class="floating-top" id="scrollTopBtn" title="Volver arriba"><i class="fas fa-arrow-up"></i></a>
+
+  <footer>
+    <p>&copy; 2025 Lesbia Barahona - Todos los derechos reservados</p>
+  </footer>
+
+  <!-- <script>
+    const scrollTopBtn = document.getElementById("scrollTopBtn");
+    window.addEventListener("scroll", () => {
+      if (window.scrollY > 300) {
+        scrollTopBtn.classList.add("show");
+      } else {
+        scrollTopBtn.classList.remove("show");
+      }
+    });
+  </script> -->
+
+</body>
+</html>
